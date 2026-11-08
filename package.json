@@ -1,0 +1,15 @@
+{
+  "name": "empire-loop",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "EMPIRE LOOP — a deterministic territory roguelite where players progressively rewrite the laws of the board.",
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "test": "node --test \"tests/*.test.mjs\"",
+    "sync-engine": "node scripts/sync-engine.mjs",
+    "build-env": "node scripts/build-env.mjs",
+    "build": "node scripts/build-env.mjs && node scripts/sync-engine.mjs"
+  },
+  "engines": { "node": ">=18" }
+}

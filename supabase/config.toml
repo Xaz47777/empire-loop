@@ -1,0 +1,14 @@
+# Minimal Supabase CLI config for EMPIRE LOOP. `supabase link --project-ref <ref>` uses this folder.
+project_id = "empire-loop"
+
+[auth]
+enabled = true
+# Players are anonymous users (persistent per browser). Also enable it in the dashboard:
+# Authentication → Sign In / Providers → "Allow anonymous sign-ins".
+enable_anonymous_sign_ins = true
+
+[functions.empire]
+verify_jwt = true
+
+[realtime]
+enabled = true
