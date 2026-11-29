@@ -2,6 +2,7 @@
   "name": "empire-loop",
   "version": "0.1.0",
   "private": true,
+  "license": "UNLICENSED",
   "type": "module",
   "description": "EMPIRE LOOP — a deterministic territory roguelite where players progressively rewrite the laws of the board.",
   "scripts": {
